@@ -6,6 +6,7 @@ A modern **Courses Screen UI** built using **Kotlin**, **Jetpack Compose**, and 
 
 ## Project Preview
 
+
 <img src="app/src/main/res/drawable/screenshot.png" width="250"/>
 
 ---
