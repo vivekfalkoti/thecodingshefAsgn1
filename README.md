@@ -1,10 +1,11 @@
-# The Coding Shef Assignment 1
+# TheCodingShef CourseScreen
 
 A modern **Courses Screen UI** built using **Kotlin**, **Jetpack Compose**, and **Material Design 3** as part of **The Coding Shef Android Development Course**.
 
 ---
 
 ## Project Preview
+_________________________________________________________________
 
 <img src="app/src/main/res/drawable/screenshot.png" width="250"/>
 
