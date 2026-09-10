@@ -50,7 +50,7 @@ class MainActivity : ComponentActivity() {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen() {
-
+//Scafold update
     Scaffold(
         containerColor = Color(0xFF303030), topBar = {
             CenterAlignedTopAppBar(
